@@ -15,11 +15,11 @@ apiKey: "AIzaSyB9MlcetaSV4i6LiuFQw4aolwZoEvxtFVQ",
 
 #### ActiviteAVenir
 
-C'est la collection qui gére les données des activités a venir qui se situe dans le component Actualité qui se situe dans le dossier Component.
+C'est la collection qui gére les données des activités a venir qui se situe dans le component Actualité qui se situe dans le dossier Components.
 
 #### ActiviteEnCours
 
-ActiviteEnCours est la collection qui gére les données des activités en cours dans le component Actualité qui se situe dans le dossier Component. 
+ActiviteEnCours est la collection qui gére les données des activités en cours dans le component Actualité qui se situe dans le dossier Components. 
 
 #### CoursEscalade
 
@@ -31,12 +31,20 @@ C'est les donnée du planning des cours de yoga qui se situe dans le component p
 
 #### DetailsPage
 <img src="imgWiki/detail-pages.PNG" alt="Détail des pages" />
-
+ C'est la collection gére toutes les informations des pages de la borne.
 
 #### Evenements
+la collection est géres les données de la page événement.
+
 
 #### Menu
 
+la collection gére les menus de la table qui est afficher que dans la page home dans le component component-menu.
+
 #### PresentationCabanes
 
+la collection PresentationCabanes contient tout le contenu de la presentation des cabanes
+
 #### Programme
+
+c'est la collection qui génére les programmes de chaque page dans le component programme-page
