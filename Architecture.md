@@ -1,1 +1,2 @@
-Welcome to the lesCabanes wiki!
+<img src="imgWiki/Capture.png" alt="Architecture" />
+
