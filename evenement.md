@@ -1,7 +1,7 @@
 # Evenement
 ## Architecture
 
-<img src="imgWiki/evenement.PNG.png" alt="Evenement" />
+<img src="imgWiki/evenement.PNG" alt="Evenement" />
 
 ## Le fichier Camp4
 

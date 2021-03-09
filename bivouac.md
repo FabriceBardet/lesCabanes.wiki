@@ -1,7 +1,7 @@
 # Bivouac
 ## Architecture
 
-<img src="imgWiki/bivouac.png" alt="Bivouac" />
+<img src="imgWiki/bivouac.PNG" alt="Bivouac" />
 
 ## Le fichier bivouac
 

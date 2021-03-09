@@ -1,7 +1,7 @@
 # Camp4
 ## Architecture
 
-<img src="imgWiki/Camp4.PNG.png" alt="Camp4" />
+<img src="imgWiki/Camp4.PNG" alt="Camp4" />
 
 ## Le fichier Camp4
 
