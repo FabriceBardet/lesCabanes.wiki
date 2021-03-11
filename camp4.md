@@ -5,9 +5,9 @@
 
 ## Le fichier Camp4
 
-le fichier camp4 est l'architecture de la page avec le component-details, component-planning et social-builder.
+le fichier camp4 est l'architecture de la page de découverte de Camp 4, avec le component-details, component-planning et social-builder.
 
-il utilise des components général du dossier Components:
+il utilise des components généraux du dossier Components:
 
 * component-header
 * actualite
