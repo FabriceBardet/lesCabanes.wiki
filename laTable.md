@@ -5,9 +5,9 @@
 
 ## Le fichier la table
 
-le fichier la table est l'architecture de la page avec le component details-table.
+Le fichier la table est l'architecture de la page de découverte de la Table, avec le component details-table.
 
-Il utilise des components général du dossier Components:
+Il utilise des components généraux du dossier Components:
 
 * component-header
 * actualite
