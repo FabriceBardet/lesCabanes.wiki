@@ -15,36 +15,36 @@ apiKey: "AIzaSyB9MlcetaSV4i6LiuFQw4aolwZoEvxtFVQ",
 
 #### ActiviteAVenir
 
-C'est la collection qui gére les données des activités a venir qui se situe dans le component Actualité qui se situe dans le dossier Components.
+C'est la collection qui gère les données des activités à venir qui sont utilisées dans le component Actualité qui se situe dans le dossier Components.
 
 #### ActiviteEnCours
 
-ActiviteEnCours est la collection qui gére les données des activités en cours dans le component Actualité qui se situe dans le dossier Components. 
+ActiviteEnCours est la collection qui gère les données des activités en cours qui sont utilisées dans le component Actualité qui se situe dans le dossier Components. 
 
 #### CoursEscalade
 
-C'est les donnée du planning des cours d'escalade qui se situe dans le component component-planning de la page camp4.
+Ce sont les données du planning des cours d'escalade, qui se situe dans le component component-planning de la page camp4.
 
 #### CoursYoga
 
-C'est les donnée du planning des cours de yoga qui se situe dans le component planning-dome de la page le-dome.
+Ce sont les données du planning des cours de yoga, qui se situe dans le component planning-dome de la page le-dome.
 
 #### DetailsPage
 <img src="imgWiki/detail-pages.PNG" alt="Détail des pages" />
- C'est la collection gére toutes les informations des pages de la borne.
+ C'est la collection qui gère toutes les informations des pages de découvertes de la borne.
 
 #### Evenements
-la collection est géres les données de la page événement.
+C'est la collection qui gère les données des différents évènements, affichées grâce à la page événement.
 
 
 #### Menu
 
-la collection gére les menus de la table qui est afficher que dans la page home dans le component component-menu.
+C'est la collection qui gère le menu du jour de la table, qui est affiché sur la page d'accueil, dans le component component-menu.
 
 #### PresentationCabanes
 
-la collection PresentationCabanes contient tout le contenu de la presentation des cabanes
+C'est la collection qui contient tout le contenu de la page de présentation du tiers-lieu
 
 #### Programme
 
-c'est la collection qui génére les programmes de chaque page dans le component programme-page
+C'est la collection qui gère les programmes de chaque page dans le component programme-page
