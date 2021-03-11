@@ -5,9 +5,9 @@
 
 ## Le fichier navigation
 
-le fichier la navigation est l'architecture de la page.
+Le fichier navigation est l'architecture de la page de découverte des cabanes, avec les boutons redirigeant vers les différentes pages.
 
-Il utilise des components général du dossier Components:
+Il utilise des components généraux du dossier Components:
 
 * component-header
 * actualite
