@@ -5,8 +5,8 @@
 
 ## Le fichier présentation cabanes
 
-le fichier présentation cabane est l'architecture de la page avec le component histoire, modal-timeline et tiers-lieu.
+Le fichier présentation des cabanes est l'architecture de la page de présentation du tiers-lieu, avec le component histoire, modal-timeline et tiers-lieu.
 
-Il utilise des components général du dossier Components:
+Il utilise des components généraux du dossier Components:
 
 * component-header
